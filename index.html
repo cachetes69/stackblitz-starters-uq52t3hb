@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caja de Cobro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>😈 Porn Hub 🧡◼️</h1>
+
+  <form id="cashForm">
+    <label>Producto:</label>
+    <input type="text" id="product" placeholder="Ej: Manzanas" required />
+
+    <label>Precio (por unidad):</label>
+    <input type="number" id="price" placeholder="Ej: 2.50" required step="0.01" />
+
+    <label>Cantidad:</label>
+    <input type="number" id="quantity" placeholder="Ej: 3" required />
+
+    <button type="submit">Calcular Total</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
